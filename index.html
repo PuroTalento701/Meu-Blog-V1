@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Blog - Dominando o VS Code</title>
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #1e1e1e;
+            color: #d4d4d4;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .header-banner {
+            background-color: #007acc;
+            color: #ffffff;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 4px solid #005999;
+        }
+        .header-banner h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        .header-banner p {
+            margin: 10px 0 0 0;
+            font-size: 1.2rem;
+            color: #e0f0ff;
+            font-style: italic;
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        h2 {
+            color: #4fc1ff;
+            font-size: 1.8rem;
+            border-left: 4px solid #007acc;
+            padding-left: 12px;
+            margin-top: 40px;
+            margin-bottom: 15px;
+        }
+        p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        strong {
+            color: #ffffff;
+        }
+        ul {
+            margin-bottom: 25px;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .shortcut-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+        }
+        .shortcut-table th, .shortcut-table td {
+            border: 1px solid #3c3c3c;
+            padding: 12px;
+            text-align: left;
+        }
+        .shortcut-table th {
+            background-color: #2d2d2d;
+            color: #569cd6;
+        }
+        .shortcut-table tr:nth-child(even) {
+            background-color: #252526;
+        }
+        .key {
+            background-color: #37373d;
+            color: #ffffff;
+            border: 1px solid #555555;
+            border-radius: 3px;
+            padding: 2px 6px;
+            font-family: monospace;
+            font-size: 0.9rem;
+        }
+        .footer {
+            margin-top: 50px;
+            border-top: 1px solid #3c3c3c;
+            padding-top: 20px;
+            font-size: 1rem;
+            color: #858585;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-banner">
+        <h1>Meu Blog</h1>
+        <p>Onde a tecnologia e a informática se encontram.</p>
+    </div>
+
+    <div class="container">
+        <h2>🚀 Dominando o VS Code: Ferramentas e Dicas para Voar na Programação</h2>
+        <p>Se você trabalha com tecnologia, estuda informática ou arrisca seus primeiros códigos no fim de semana, com certeza já ouviu falar ou usa o <strong>Visual Studio Code (VS Code)</strong>. Desenvolvido pela Microsoft, ele deixou de ser apenas um "editor de texto leve" para se tornar o ambiente de desenvolvimento definitivo para milhões de programadores pelo mundo.</p>
+        <p>Mas será que você está extraindo 100% do potencial dele? No post de hoje do <strong>Meu Blog</strong>, vamos explorar o que faz o VS Code ser tão especial e separar as extensões e atalhos que vão mudar completamente o seu fluxo de trabalho.</p>
+
+        <h2>Por que o VS Code domina o mercado?</h2>
+        <p>A resposta é simples: <strong>equilíbrio</strong>. Ele consegue ser extremamente leve (diferente de IDEs parrudas que pesam em computadores mais modestos) e, ao mesmo tempo, infinitamente expansível.</p>
+        <ul>
+            <li><strong>Multilinguagem:</strong> Suporta desde o básico HTML/CSS até Python, Java, C++ e TypeScript.</li>
+            <li><strong>Comunidade Gigante:</strong> Se você precisa de uma funcionalidade, alguém provavelmente já criou uma extensão para isso.</li>
+            <li><strong>Integração Nativa:</strong> Git, terminal integrado e depuração de código funcionam direto na caixa.</li>
+        </ul>
+
+        <h2>🔌 Extensões Obrigatórias (Informática na Prática)</h2>
+        <p>Para transformar seu VS Code em uma máquina de produtividade, instale essas extensões agora mesmo:</p>
+        <ul>
+            <li><strong>Prettier - Code Formatter:</strong> Chega de perder tempo organizando espaços e quebras de linha. Ele formata seu código automaticamente ao salvar.</li>
+            <li><strong>GitLens:</strong> Se você trabalha em equipe, essa extensão é um mapa do tesouro. Ela mostra quem alterou cada linha de código e quando.</li>
+            <li><strong>Live Server:</strong> Essencial para desenvolvedores web. Abre um servidor local dinâmico que atualiza a página no navegador em tempo real assim que você salva o arquivo.</li>
+            <li><strong>Auto Rename Tag:</strong> Mudou a tag aberta no HTML? Ele muda a tag de fechamento automaticamente. Economia pura de cliques.</li>
+        </ul>
+
+        <h2>⌨️ Atalhos de Teclado que Salvam Vidas</h2>
+        <p>O bom profissional de TI sabe que quanto menos ele tirar as mãos do teclado, mais rápido ele produz. Veja esses três comandos essenciais:</p>
+
+        <table class="shortcut-table">
+            <thead>
+                <tr>
+                    <th>Atalho (Windows/Linux)</th>
+                    <th>Atalho (Mac)</th>
+                    <th>Ação / Funcionalidade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="key">Ctrl</span> + <span class="key">P</span></td>
+                    <td><span class="key">Cmd</span> + <span class="key">P</span></td>
+                    <td>Busca rápida de arquivos pelo nome.</td>
+                </tr>
+                <tr>
+                    <td><span class="key">Ctrl</span> + <span class="key">\</span></td>
+                    <td><span class="key">Cmd</span> + <span class="key">\</span></td>
+                    <td>Divide a tela do editor ao meio (Lado a lado).</td>
+                </tr>
+                <tr>
+                    <td><span class="key">Alt</span> + <span class="key">▲ / ▼</span></td>
+                    <td><span class="key">Opt</span> + <span class="key">▲ / ▼</span></td>
+                    <td>Move a linha de código atual para cima ou para baixo.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Conclusão</h2>
+        <p>O VS Code é o reflexo da evolução da informática moderna: ferramentas acessíveis, customizáveis e focadas na experiência do usuário. Dedicar alguns minutos para configurar seu ambiente hoje vai te economizar horas de trabalho amanhã.</p>
+        <p>E você, qual extensão não pode faltar no seu VS Code? Deixe seu comentário aqui embaixo e vamos trocar uma ideia!</p>
+
+        <div class="footer">
+            <p>Gostou do conteúdo? Não se esqueça de favoritar o <strong>Meu Blog</strong> para não perder as próximas novidades do mundo da tecnologia!</p>
+        </div>
+    </div>
+
+</body>
+</html>
